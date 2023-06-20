@@ -15,8 +15,8 @@ an adapter connected to the computer. Certain functions require a specific block
 
 ### Parameters
 
-- **filter**: *table* - uses a [filter table](/Filter.md) to filter items returned
+- **filter**: *table* - uses a [filter table](Objects#filter-tables) to filter items returned
 
 ### returns
 
-*table* - A numbered list consisting of elements of type [Item](https://github.com/398-Studios/opencomputers-wiki/wiki/Objects) corresponding to items found in the ME system
+*table* - A numbered list consisting of elements of type [Item](Objects#Items) corresponding to items found in the ME system

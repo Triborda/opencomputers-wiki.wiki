@@ -19,4 +19,4 @@ an adapter connected to the computer. Certain functions require a specific block
 
 ### returns
 
-*table* - A numbered list consisting of elements of type [Item](/Item.md) corresponding to items found in the ME system
+*table* - A numbered list consisting of elements of type [Item](/Objects) corresponding to items found in the ME system

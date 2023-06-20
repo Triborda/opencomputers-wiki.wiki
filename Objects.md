@@ -1,3 +1,6 @@
+# Objects in OC Lua
+most Objects in this page are hash tables, all are at the time of writing this.
+
 # Item
 
 An item is a hash table, [essentially an object](https://www.lua.org/pil/16.html) consisting of values attatched to "keys"

@@ -34,3 +34,25 @@ item = {
   name = "minecraft:stone"
 }
 ```
+
+# Filter tables
+
+A filter table is a user defined hash table of keys with values. A filter table may be used to whitelist results when a function returns
+a table of hash tables or objects. in the case of `getItemsInNetwork()` from [the me system functions](/AE2/ME-basic.md) a filter table 
+will tell the function to only return the items with key values that match the filter table key values.
+
+### Example usage
+
+```lua
+-- imports
+local component = require("component")
+local me = component.proxy(component.me_interface.address)
+local ser = require("serialization")
+-- main
+-- filter for size equal to 32
+filter = {
+    size = 32
+}
+-- output all items in ME system with stack size equal to 32
+io.write(ser.serialize(me.getItemsInNetwork(filter)))
+```

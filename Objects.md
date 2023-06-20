@@ -38,7 +38,7 @@ item = {
 # Filter tables
 
 A filter table is a user defined hash table of keys with values. A filter table may be used to whitelist results when a function returns
-a table of hash tables or objects. in the case of `getItemsInNetwork()` from [the me system functions](AE2#) a filter table 
+a table of hash tables or objects. in the case of `getItemsInNetwork()` from [the me system functions](AE2#common-functions-for-all-me-system-blocks) a filter table 
 will tell the function to only return the items with key values that match the filter table key values.
 
 ### Example usage

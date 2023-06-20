@@ -3,18 +3,16 @@ most Objects in this page are hash tables, all are at the time of writing this.
 
 # Item
 
-An item is a hash table, [essentially an object](https://www.lua.org/pil/16.html) consisting of values attatched to "keys"
+An item is a hash table consisting of the key, values:
 
-An item has key, values of
-
-- **damage**: *integer* describes how much durability an item has lost, think of this value as max_durability - current_durability
-- **isCraftable**: *boolean* (Specific to AE2 ME systems) if the item is a crafting result from an encoded pattern in any ME autocrafting multiblocks this is true
-- **size**: *integer* number of items found in that item stack, this value may be higher than 64 if the item stack is in an ME system
-- **maxSize**: *integer* maximum number of items in a stack of this item, this value may not change depending on what the item is contained in
-- **label**: *String* the item label, e.g "Gold Ingot"
-- **maxDamage**: *integer* the maximum durability of an item (or the maximum amount of damage an item may take before breaking)
-- **hasTag**: *boolean* if the item has an NBT tag this value is true
-- **name**: *String* the item name, e.g minecraft:gold_ingot
+- **damage**: *integer* - describes how much durability an item has lost, think of this value as max_durability - current_durability
+- **isCraftable**: *boolean* - (Specific to AE2 ME systems) if the item is a crafting result from an encoded pattern in any ME autocrafting multiblocks this is true
+- **size**: *integer* - number of items found in that item stack, this value may be higher than 64 if the item stack is in an ME system
+- **maxSize**: *integer* - maximum number of items in a stack of this item, this value may not change depending on what the item is contained in
+- **label**: *String* - the item label, e.g "Gold Ingot"
+- **maxDamage**: *integer* - the maximum durability of an item (or the maximum amount of damage an item may take before breaking)
+- **hasTag**: *boolean* - if the item has an NBT tag this value is true
+- **name**: *String* - the item name, e.g minecraft:gold_ingot
 
 Further entries are only applicable if config file has been edited to enable them
 

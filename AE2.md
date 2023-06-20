@@ -1,0 +1,9 @@
+AE2 with OC
+
+OC has support for AE2 ME systems in the base mod. ME systems may be accessed when a block from the ME system is placed next to an adapter connected to the computer. Certain functions require a specific block to be connected to the adapter.
+
+    [All ME blocks]
+    [ME Controller]
+    [ME Interface]
+    [ME Import Bus]
+    [ME Export Bus]

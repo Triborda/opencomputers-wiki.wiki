@@ -1,5 +1,5 @@
 - [AE2](AE2)
     - [Common methods](AE2#common-functions-for-all-me-system-blocks)
 - [Objects](Objects)
-    - [Item](Item)
-    - [Filter](filter-tables)
+    - [Item](Objects#Item)
+    - [Filter](Objects#filter-tables)

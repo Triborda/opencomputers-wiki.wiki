@@ -57,3 +57,25 @@ filter = {
 -- output all items in ME system with stack size equal to 32
 io.write(ser.serialize(me.getItemsInNetwork(filter)))
 ```
+
+# ME_CPU
+
+An ME_CPU object is a hash table that has values describing the status of an ME CPU multiblock
+
+An ME_CPU has key, values of:
+
+- **busy**: *boolean* - If the CPU is currently crafting this will return true, false otherwise
+- **coprocessors**: *integer* - The number of coprocessor blocks in this multiblock
+- **name**: *string* - The name of this CPU as the ME system reads it. This may be changed by renaming one of the blocks in the multiblock on an anvil
+- **storage**: *integer* - The total amount of crafting storage availible in the CPU. a single 1k crafting storage block equates to 1024 storage
+
+Code block below shows ME_CPU table of a multiblock with a 1k crafting storage block, two coprocessors and a crafting monitor
+
+```lua
+me_cpu = {
+    busy = false,
+    coprocessors = 2,
+    name = "",
+    storage = 1024
+}
+```

@@ -17,7 +17,7 @@ An item is a hash table consisting of the key, values:
 Further entries are only applicable if config file has been edited to enable them
 
 - **id**: *integer* - the item id e.g for gold: 266. Vanilla ids will remain constant for a given version of the game, however mod items may fluctuate depending on modpack. Use at your own risk. *requires insertIdsInConverters=true*
-- **oreNames**: *String* - the item group(/s) that this item belongs to e.g for white glass:"blockGlass", "blockGlassWhite" *requires insertIdsInConverters=true*
+- **oreNames**: *Table* - the item group(/s) that this item belongs to e.g for white glass:"blockGlass", "blockGlassWhite" *requires insertIdsInConverters=true*
 
 Code block below shows the Item table of stone
 

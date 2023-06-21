@@ -20,3 +20,13 @@ an adapter connected to the computer. Certain functions require a specific block
 ### returns
 
 *table* - A numbered list consisting of elements of type [Item](Objects#Item) corresponding to items found in the ME system
+
+## `getCpus():table`
+
+### Parameters
+
+none
+
+### Returns
+
+*table* - A numbered list consisting of elements of type [ME_CPU] corresponding to all AE2 CPU multiblocks connected to the ME system

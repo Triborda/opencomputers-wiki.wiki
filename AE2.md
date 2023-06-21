@@ -29,4 +29,4 @@ none
 
 ### Returns
 
-*table* - A numbered list consisting of elements of type [ME_CPU] corresponding to all AE2 CPU multiblocks connected to the ME system
+*table* - A numbered list consisting of elements of type [ME_CPU](Objects#ME_CPU) corresponding to all AE2 CPU multiblocks connected to the ME system
